@@ -1,0 +1,27 @@
+{
+  "UserRegister": {
+    "Nombre": "Name",
+    "Email": "Email",
+    "Apellido": "Last name",
+    "Roles": "Rols",
+    "Toaster": {
+      "UsuarioActualizado": "User successfully updated.",
+      "ErrorActualizacion": "There was an error updating the user.",
+      "ErrorCamposRequeridos": "Complete all required fields before continuing.",
+      "UsuarioEliminado": "User successfully deleted",
+      "UsuarioExistente": "User account already exists."
+    },
+    "UsuarioRegistrado": "The user was successfully registered",
+    "RegistrarUsuario": "Register users",
+    "EditarUsario": "Edit User",
+    "Usuario": "User",
+    "Contraseña": "Password",
+    "InformationUserCreated": "It is essential to store this information; once this window is closed, it will cannot be retrieved.",
+    "ModalWarning": {
+      "Advertencia": "Warning",
+      "Descripcion": "Please confirm the information is stored. Once this window is closed, it will cannot be retrieved.",
+      "Confirmar": "Confirm",
+      "Cancelar": "Cancel, return to info"
+    }
+  }
+}

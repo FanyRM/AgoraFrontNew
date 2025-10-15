@@ -1,0 +1,14 @@
+{
+  "Forbidden": {
+    "Title": "Acceso no autorizado",
+    "Description": "No tienes permiso para ver esta página",
+    "Button": "Regresar",
+    "Note": "Por favor contacta al administrador si necesitas acceso"
+  },
+  "NotFound": {
+    "Title": "Página no encontrada",
+    "Description": "La página que buscas no existe",
+    "Button": "Regresar",
+    "Note": "Página en construcción o la redirección está mal configurada"
+  }
+}

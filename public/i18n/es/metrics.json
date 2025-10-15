@@ -1,0 +1,28 @@
+{
+  "metrics": {
+    "overview": "Resumen",
+    "responses": "Respuestas",
+    "generalProgress": "Avance general",
+    "allLaunches": "Todos los lanzamientos",
+    "filterByLaunch": "Filtrar por lanzamiento",
+    "selectLaunch": "Seleccionar lanzamiento",
+
+    "anonymous": "Anónimo",
+    "public": "Público",
+    "assigned": "Asignado",
+    "assignedWithDelay": "Asignado con retroalimentación",
+    "assignedDistribution": "Distribución de asignados",
+    "delayedDistribution": "Distribución de asignados con retroalimentación",
+
+    "assignedDetails": "Detalles de asignados",
+    "delayedDetails": "Detalles de asignados con retroalimentación",
+
+    "status": {
+      "notStarted": "No iniciado",
+      "inProcess": "En proceso",
+      "completed": "Completado",
+      "inFeedback": "En retroalimentación",
+      "completedOutOfTime": "Completado fuera de tiempo"
+    }
+  }
+}

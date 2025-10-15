@@ -1,0 +1,169 @@
+{
+  "CrearAsset": {
+    "SelectEsquemaLabel": "Schema name",
+    "SelectFormularioPlaceholder": "Select a form",
+    "DatosBase": "Default fields",
+    "DatosBaseDescripcion": "Default clients defined by the customer",
+    "DatosEsquema": "Schema fields",
+    "DatosEsquemaDescripcion": "Fields defined by the schema",
+    "SinCampos": "No data",
+    "Etiquetas": "Tags",
+    "Referencia": "Num. Reference: ",
+    "Campo": "Field",
+    "Toaster": {
+      "FaltanCampos": "Missing obligatory fields",
+      "SinCampos": "Please select a valid schema",
+      "ActualizacionExitosa": "Asset updated successfully"
+    },
+    "CampoRequerido": "Required field",
+    "SinValor": "No value",
+    "Anterior": "Previous",
+    "Siguiente": "Next",
+    "SeccionDe": "Section {{current}} of {{total}}",
+    "UltimaSeccionCompletada": "Last section completed",
+    "CamposDelFormulario": "Form fields",
+    "SeccionesDelFormulario": "Form sections",
+    "SeccionCon": "Section with {{count}} field{{plural}}"
+  },
+  "Asignar": {
+    "FirmaEntrega": "Delivery signature"
+  },
+  "Estatus": {
+    "Stock": "Stock",
+    "Assigned": "Assigned",
+    "InMaintenance": "In maintenance",
+    "Decommissioned": "Decommissioned",
+    "Default": "Not found"
+  },
+  "Timeline": {
+    "Titulo": "Assignment history"
+  },
+  "FileGallery": {
+    "ErrorCarga": "Error loading asset files",
+    "NombreArchivo": "File name: ",
+    "VistaPrevia": "Preview",
+    "Descargar": "Download",
+    "Titulo": "Resource files",
+    "Cargando": "Loading files...",
+    "Reintentar": "Retry",
+    "EmpleadoAsignado": "Assigned employee: ",
+    "RecursoAsignadoPor": "Asset assigned by: ",
+    "ArchivoPrincipal": "Main file",
+    "SubArchivoPrincipal": "Resource's main document",
+    "FirmaEmpleado": "Employee signature",
+    "SubFirmaEmpleado": "Signed by: ",
+    "SubFirmaEntrega": "Asset delivery's signature",
+    "SinNombre": "Non name"
+  },
+  "Firma": {
+    "Labels": {
+      "Tip": "Tip: You can use a mouse, trackpad or touchscreen to sign",
+      "SignatureOptions": "Signature options"
+    },
+    "Actions": {
+      "Clear": "Clear",
+      "SaveSignature": "Save Signature",
+      "Saving": "Saving...",
+      "UploadFile": "Upload file",
+      "SignSketch": "Digital signature"
+    },
+    "Modals": {
+      "SketchTitle": "Sign"
+    },
+    "Errors": {
+      "EmptySignature": "Please provide your signature before saving.",
+      "ExportError": "An error occurred while saving the signature."
+    },
+    "Messages": {
+      "SignatureSaved": "Signature saved successfully.",
+      "EmptyWarning": "The canvas is empty. Draw a signature to enable the save button."
+    }
+  },
+  "validation": {
+    "nameRequired": "First name is required",
+    "lastNameRequired": "Last name is required",
+    "noFieldsInForm": "There are no fields in the form",
+    "completePersonalData": "Please complete the required personal information",
+    "missingFields": "Missing required fields",
+    "completeSectionFields": "Complete the required fields in this section"
+  },
+  "form": {
+    "notYetOpen": "The form is not yet available",
+    "closed": "The form has been closed",
+    "daysRemaining": "days remaining",
+    "assignedForm": "Assigned Form",
+    "publicForm": "Public Form",
+    "anonymousForm": "Anonymous Form",
+    "form": "Form",
+    "personalInformation": "Personal Information",
+    "personalInformationDesc": "Please complete your personal information to continue with the form",
+    "firstName": "First Name",
+    "firstNamePlaceholder": "Enter your first name",
+    "participantFullName": "Participant's full name",
+    "firstNameDescription": "Required field to identify the participant",
+    "lastName": "Last Name",
+    "lastNamePlaceholder": "Enter your last name",
+    "participantLastName": "Participant's last name",
+    "lastNameDescription": "Required field to identify the participant",
+    "progress": "Progress",
+    "requiredFields": "required fields",
+    "completionProgress": "Completion progress",
+    "readyToSubmit": "Ready to submit?",
+    "reviewAnswers": "Review your answers before continuing",
+    "submitFormComplete": "Submit complete form",
+    "submitForm": "Submit",
+    "formNotAvailable": "Form Not Available",
+    "responseForm": "Response form",
+    "formQuestions": "Form Questions",
+    "formQuestionsDesc": "Fields marked with (*) are mandatory",
+    "saveProgress": "Save Progress",
+    "saveProgressDesc": "Save your progress to continue later",
+    "saveProgressButton": "Button to save form progress",
+    "saving": "Saving...",
+    "save": "Save",
+    "allFieldsCompleted": "All fields have been completed",
+    "completeAllRequired": "Complete all required fields",
+    "submitFormButton": "Button to submit the complete form",
+    "tips": "Tips",
+    "assignedFormTip": "Your progress is saved automatically. You can close and return later.",
+    "generalFormTip": "Review your answers before submitting. You won't be able to edit them afterwards.",
+    "savingProgress": "Saving progress...",
+    "labels": {
+      "assigned": "ASSIGNED",
+      "public": "PUBLIC",
+      "anonymous": "ANONYMOUS",
+      "unknown": "UNKNOWN"
+    }
+  },
+  "errors": {
+    "missingParameters": "Missing parameters",
+    "requiresFormIds": "formAssignedId or formProgrammedId is required",
+    "errorLoadingData": "Error loading form data",
+    "formNotFound": "Form not found",
+    "noPermissions": "You don't have permissions to access this form",
+    "notAuthenticated": "User not authenticated",
+    "errorSubmittingResponse": "Error submitting form response",
+    "errorSavingPartialResponse": "Error saving form progress"
+  },
+  "catalog": {
+    "errorLoadingCatalogs": "Error loading form catalogs"
+  },
+  "success": {
+    "responseSent": "Response sent successfully",
+    "responseUpdated": "Response updated successfully",
+    "partialResponseSaved": "Progress saved successfully"
+  },
+  "feedback": {
+    "descripcion": "This form has been marked as feedback. Are you sure you want to save the form with the changes made? To finish, you will need to enter the challenge key.",
+    "title": "Sign Form",
+    "messageinitial": "The form has been completed, you should continue with the feedback.",
+    "confirmar": "Start Feedback",
+    "advertencia": "Feedback Warning",
+    "feedbackKey": "Feedback Key"
+  },
+  "partialSave": {
+    "title": "Partial Save Complete",
+    "description": "Your progress has been saved successfully. You can continue filling out the form later.",
+    "info": "Remember that you can access this form again to complete the missing information."
+  }
+}

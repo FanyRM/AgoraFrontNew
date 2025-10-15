@@ -1,0 +1,27 @@
+{
+  "UserRegister": {
+    "Nombre": "Nombre",
+    "Email": "Correo electrónico",
+    "Apellido": "Apellido",
+    "Roles": "Roles",
+    "Toaster": {
+      "UsuarioActualizado": "Usuario actualizado correctamente.",
+      "ErrorActualizacion": "Hubo un error al actualizar el usuario.",
+      "ErrorCamposRequeridos": "Completa todos los campos obligatorios antes de continuar.",
+      "UsuarioEliminado": "Usuario eliminado con éxito",
+      "UsuarioExistente": "La cuenta de usuario ya existe."
+    },
+    "UsuarioRegistrado": "Usuario registrado con éxito",
+    "RegistrarUsuario": "Registrar usuarios",
+    "EditarUsario": "Editar Usuario",
+    "Usuario": "Usuario",
+    "Contraseña": "Contraseña",
+    "InformationUserCreated": "Es indispensable que se almacene esta información, una vez cerrada esta ventana no será posible su recuperación",
+    "ModalWarning": {
+      "Advertencia": "Advertencia",
+      "Descripcion": "Por favor confirme que la información fue almacenada. Una vez cerrada esta ventana no será posible su recuperación",
+      "Confirmar": "Confirmar",
+      "Cancelar": "Cancelar, volver a la información"
+    }
+  }
+}

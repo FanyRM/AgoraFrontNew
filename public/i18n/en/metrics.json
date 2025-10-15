@@ -1,0 +1,28 @@
+{
+  "metrics": {
+    "overview": "Overview",
+    "responses": "Responses",
+    "generalProgress": "General progress",
+    "allLaunches": "All launches",
+    "filterByLaunch": "Filter by launch",
+    "selectLaunch": "Select launch",
+
+    "anonymous": "Anonymous",
+    "public": "Public",
+    "assigned": "Assigned",
+    "assignedWithDelay": "Assigned with feedback",
+    "assignedDistribution": "Assigned distribution",
+    "delayedDistribution": "Assigned with feedback distribution",
+
+    "assignedDetails": "Assigned details",
+    "delayedDetails": "Assigned with feedback details",
+
+    "status": {
+      "notStarted": "Not started",
+      "inProcess": "In progress",
+      "completed": "Completed",
+      "inFeedback": "In feedback",
+      "completedOutOfTime": "Completed out of time"
+    }
+  }
+}

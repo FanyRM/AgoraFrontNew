@@ -1,0 +1,41 @@
+{
+  "Page": {
+    "AdministrarTenants": "Systems",
+    "TagConfiguration": "Configuration",
+    "FormList": "Forms",
+    "FormConfiguration": "Configuration",
+    "Personal": "Participants",
+    "Forms": "Responses",
+    "CreateForms": "Form register",
+    "EditForm": "Form details",
+    "ViewForm": "Form review",
+    "Reports": "Reports",
+    "Users": "Users",
+    "Maintenance": "Maintenance"
+  },
+  "Navbar": {
+    "Clientes": "Systems",
+    "General": "General",
+    "Administrator": "Administrator",
+    "Manager": "Manager",
+    "Operator": "Operator"
+  },
+  "Index": {
+    "GeneralIndex": "General",
+    "AssimmentGeneral": "Assignments"
+  },
+  "Descriptions": {
+    "Customer": {
+      "Customer": "Customer management",
+      "Field": "Configure customer fields",
+      "Tag": "Configure customer tags",
+      "Users": "Configure users"
+    },
+    "General": {
+      "Schemas": "General schema configuration",
+      "Forms": "General asset management",
+      "Personal": "General personnel management",
+      "Maintenance": "General maintenance management"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "accesskey": {
+    "rutaAcceso": "Ruta de Acceso",
+    "rutaAccesoDesc": "URL de acceso directo al formulario",
+    "key": "Access Key",
+    "keyDesc": "Clave de acceso al formulario",
+    "informacionAcceso": "Información de Acceso",
+    "copiar": "Copiar",
+    "copiado": "Copiado",
+    "abrir": "Abrir",
+    "copiarClave": "Copiar Clave"
+  }
+}

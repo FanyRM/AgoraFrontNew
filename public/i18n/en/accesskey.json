@@ -1,0 +1,13 @@
+{
+  "accesskey": {
+    "rutaAcceso": "Access Path",
+    "rutaAccesoDesc": "Direct access URL to the form",
+    "key": "Access Key",
+    "keyDesc": "Form access key",
+    "informacionAcceso": "Access Information",
+    "copiar": "Copy",
+    "copiado": "Copied",
+    "abrir": "Open",
+    "copiarClave": "Copy Key"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "CrearAsset": {
+    "SelectEsquemaLabel": "Nombre del esquema",
+    "SelectFormularioPlaceholder": "Seleccione un formulario",
+    "DatosBase": "Campos base",
+    "DatosBaseDescripcion": "Campos por defecto definidos por el cliente",
+    "DatosEsquema": "Campos del esquema",
+    "DatosEsquemaDescripcion": "Campos definidos por el esquema",
+    "SinCampos": "Sin campos para mostrar",
+    "Etiquetas": "Etiquetas",
+    "Referencia": "No. Referencia: ",
+    "Campo": "campo",
+    "Toaster": {
+      "FaltanCampos": "Faltan campos obligatorios",
+      "SinCampos": "Por favor elija un esquema válido",
+      "ActualizacionExitosa": "Recurso Actualizado exitosamente"
+    },
+    "CampoRequerido": "Campo requerido",
+    "SinValor": "Sin valor",
+    "Anterior": "Anterior",
+    "Siguiente": "Siguiente",
+    "SeccionDe": "Sección {{current}} de {{total}}",
+    "UltimaSeccionCompletada": "Última sección completada",
+    "CamposDelFormulario": "Campos del formulario",
+    "SeccionesDelFormulario": "Secciones del formulario",
+    "SeccionCon": "Sección con {{count}} campo{{plural}}"
+  },
+  "Asignar": {
+    "FirmaEntrega": "Firma de entrega"
+  },
+  "Estatus": {
+    "Stock": "En stock",
+    "Assigned": "Asignado",
+    "InMaintenance": "En mantenimiento",
+    "Decommissioned": "Baja",
+    "Default": "No encontrado"
+  },
+  "Timeline": {
+    "Titulo": "Historial de asignaciones"
+  },
+  "FileGallery": {
+    "ErrorCarga": "Error al cargar los archivos del activo",
+    "NombreArchivo": "Nombre del archivo: ",
+    "VistaPrevia": "Vista previa",
+    "Descargar": "Descargar",
+    "Titulo": "Archivos del recurso",
+    "Cargando": "Cargando archivos...",
+    "Reintentar": "Reintentar",
+    "EmpleadoAsignado": "Empleado asignado: ",
+    "RecursoAsignadoPor": "Recurso asignado por: ",
+    "ArchivoPrincipal": "Archivo principal",
+    "SubArchivoPrincipal": "Documento principal del recurso",
+    "FirmaEmpleado": "Firma del empleado",
+    "SubFirmaEmpleado": "Firmado por: ",
+    "SubFirmaEntrega": "Firma de entrega del activo",
+    "SinNombre": "Sin nombre"
+  },
+  "Firma": {
+    "Labels": {
+      "Tip": "Consejo: Puedes usar mouse, trackpad o pantalla táctil para firmar",
+      "SignatureOptions": "Opciones de firma"
+    },
+    "Actions": {
+      "Clear": "Limpiar",
+      "SaveSignature": "Guardar Firma",
+      "Saving": "Guardando...",
+      "UploadFile": "Subir archivo",
+      "SignSketch": "Firma digital"
+    },
+    "Modals": {
+      "SketchTitle": "Firmar"
+    },
+    "Errors": {
+      "EmptySignature": "Por favor, realiza tu firma antes de guardar.",
+      "ExportError": "Ocurrió un error al guardar la firma."
+    },
+    "Messages": {
+      "SignatureSaved": "Firma guardada exitosamente.",
+      "EmptyWarning": "El canvas está vacío. Dibuje una firma para habilitar el botón de guardar."
+    }
+  },
+  "validation": {
+    "nameRequired": "El nombre es requerido",
+    "lastNameRequired": "El apellido es requerido",
+    "noFieldsInForm": "No hay campos en el formulario",
+    "completePersonalData": "Por favor complete los datos personales requeridos",
+    "missingFields": "Faltan campos obligatorios",
+    "completeSectionFields": "Complete los campos requeridos de esta sección"
+  },
+  "form": {
+    "notYetOpen": "El formulario aún no está disponible",
+    "closed": "El formulario ha sido cerrado",
+    "daysRemaining": "días restantes",
+    "assignedForm": "Formulario Asignado",
+    "publicForm": "Formulario Público",
+    "anonymousForm": "Formulario Anónimo",
+    "form": "Formulario",
+    "personalInformation": "Información Personal",
+    "personalInformationDesc": "Por favor complete sus datos personales para continuar con el formulario",
+    "firstName": "Nombre",
+    "firstNamePlaceholder": "Ingrese su nombre",
+    "participantFullName": "Nombre completo del participante",
+    "firstNameDescription": "Campo requerido para identificar al participante",
+    "lastName": "Apellido",
+    "lastNamePlaceholder": "Ingrese su apellido",
+    "participantLastName": "Apellido completo del participante",
+    "lastNameDescription": "Campo requerido para identificar al participante",
+    "progress": "Progreso",
+    "requiredFields": "campos requeridos",
+    "completionProgress": "Progreso de completado",
+    "readyToSubmit": "¿Listo para enviar?",
+    "reviewAnswers": "Revise sus respuestas antes de continuar",
+    "submitFormComplete": "Enviar formulario completo",
+    "submitForm": "Enviar",
+    "formNotAvailable": "Formulario No Disponible",
+    "responseForm": "Formulario de respuesta",
+    "formQuestions": "Preguntas del Formulario",
+    "formQuestionsDesc": "Los campos marcados con (*) son obligatorios",
+    "saveProgress": "Guardar Progreso",
+    "saveProgressDesc": "Guarde su progreso para continuar más tarde",
+    "saveProgressButton": "Botón para guardar progreso del formulario",
+    "saving": "Guardando...",
+    "save": "Guardar",
+    "allFieldsCompleted": "Todos los campos han sido completados",
+    "completeAllRequired": "Complete todos los campos requeridos",
+    "submitFormButton": "Botón para enviar el formulario completo",
+    "tips": "Consejos",
+    "assignedFormTip": "Su progreso se guarda automáticamente. Puede cerrar y volver más tarde.",
+    "generalFormTip": "Revise sus respuestas antes de enviar. No podrá editarlas después.",
+    "savingProgress": "Guardando progreso...",
+    "labels": {
+      "assigned": "ASIGNADO",
+      "public": "PÚBLICO",
+      "anonymous": "ANÓNIMO",
+      "unknown": "DESCONOCIDO"
+    }
+  },
+  "errors": {
+    "missingParameters": "Parámetros faltantes",
+    "requiresFormIds": "Se requiere formAssignedId o formProgrammedId",
+    "errorLoadingData": "Error cargando los datos del formulario",
+    "formNotFound": "Formulario no encontrado",
+    "noPermissions": "No tiene permisos para acceder a este formulario",
+    "notAuthenticated": "Usuario no autenticado",
+    "errorSubmittingResponse": "Error al enviar la respuesta del formulario",
+    "errorSavingPartialResponse": "Error al guardar el progreso del formulario"
+  },
+  "catalog": {
+    "errorLoadingCatalogs": "Error al cargar los catálogos del formulario"
+  },
+  "success": {
+    "responseSent": "Respuesta enviada correctamente",
+    "responseUpdated": "Respuesta actualizada correctamente",
+    "partialResponseSaved": "Progreso guardado correctamente"
+  },
+  "feedback": {
+    "descripcion": "Este formulario ha sido marcado como retroalimentación.\n ¿Estás seguro de que deseas guardar el formulario con los cambios realizados?\nPara finalizar, deberás ingresar la clave de reto.",
+    "title": "Firmar Formulario",
+    "messageinitial": "El formulario ha sido completado, debera continuar con la retroalimentación.",
+    "confirmar": "Iniciar Retroalimenación",
+    "advertencia": "Advertencia Retroalimenación",
+    "feedbackKey": "Clave de Retroalimenación"
+  },
+  "partialSave": {
+    "title": "Guardado Parcial Completado",
+    "description": "Tu progreso ha sido guardado exitosamente. Puedes continuar llenando el formulario más tarde.",
+    "info": "Recuerda que puedes acceder nuevamente a este formulario para completar la información faltante."
+  }
+}

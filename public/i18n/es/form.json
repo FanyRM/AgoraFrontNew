@@ -1,0 +1,233 @@
+{
+  "FormList": {
+    "FormName": "Nombre del formulario",
+    "SelectTags": "Seleccionar etiquetas",
+    "NuevoFormulario": "Agregar nuevo formulario",
+    "LaunchFolio": "Folio de lanzamiento",
+    "SelectFolio": "Seleccionar asignación",
+    "Retro": "Comentarios de la Retroalimentación",
+    "Retroalimentacion": "Retroalimentación",
+    "Toaster": {
+      "FormAgregado": "Formulario agregado satisfactoriamente",
+      "ErrorFormulario": "Faltan datos del formulario",
+      "CampoAgregado": "Campo agregado exitosamente",
+      "ExitoEliminar": "Registro eliminado exitosamente"
+    }
+  },
+  "FormLaunch": {
+    "launchDate": "Fecha Inicio",
+    "CloseDate": "Fecha Fin",
+    "TypeForm": "Tipo Formulario",
+    "CreateFormLaunch": "Programar lanzamiento",
+    "folio": "Folio",
+    "Status": "Estatus",
+    "Toaster": {
+      "CampoAgregado": "Lanzamiento agregado con éxito",
+      "ExitoEliminar": "Registro eliminado exitosamente"
+    },
+    "LaunchStatus": {
+      "Closed": "Cerrado",
+      "InProgress": "En progreso",
+      "NotStarted": "Sin iniciar"
+    }
+  },
+  "FormAssignment": {
+    "NombreEncuesta": "Nombre de la encuesta",
+    "surveyNamePlaceholder": "Ingrese el nombre de la encuesta",
+    "periodoDisponibilidad": "Periodo de disponibilidad",
+    "launchDate": "Fecha de inicio",
+    "closeDate": "Fecha de fin",
+    "EditDates": "Editar fechas",
+    "AddNewParticipant": "Asignar participante",
+    "SelectAssiment": "Seleccionar participante",
+    "NoDate": "Sin fecha asignada",
+    "FormularioNoAbierto": "Formulario no abierto",
+    "FormExpired": "El formulario ha expirado",
+    "Table": {
+      "Participante": "Participante",
+      "Estado": "Estado",
+      "Inicio": "Inicio",
+      "UltimaModificacion": "Última fecha de modificación",
+      "Acciones": "Acciones"
+    },
+    "EditDateModal": {
+      "Title": "Editar fecha fin"
+    },
+    "Errors": {
+      "FormularioFechaFaltante": "Falta el formulario seleccionado o la fecha para actualizar"
+    },
+    "Toaster": {
+      "NoParticipantes": "Debe seleccionar al menos un participante",
+      "ParticipanteAsignado": "Participante asignado exitosamente",
+      "ParticipanteDesasignado": "Participante desasignado exitosamente",
+      "CampoEditado": "Campo editado exitosamente"
+    }
+  },
+  "TypeForm": {
+    "WithAssignments": "Asignado",
+    "Anonymous": "Anónimo",
+    "Open": "Abierto",
+    "AssignedWithFeedback": "Asignado con retroalimentación"
+  },
+  "FieldVariations": {
+    "NormalText": "Texto Normal",
+    "RichText": "Texto Enriquecido",
+    "RichTextStatic": "Texto Enriquecido Estatico",
+    "UniqueSelection": "Selección unica",
+    "UniqueSelectionList": "Lista desplegable (una opción)",
+    "MultipleSelectionList": "Lista de opciones (tipo encuesta)",
+    "MultipleSelection": "Selección Múltiple",
+    "FeedbackString": "Texto de retroalimentación"
+  },
+  "FormStatus": {
+    "Assigned": "Asignado",
+    "InProgress": "En progreso",
+    "Open": "Abierto",
+    "Completed": "Completado",
+    "CompletedOutOfTime": "Completado fuera de tiempo",
+    "Feedback": "Retroalimentación"
+  },
+  "FormEdit": {
+    "Campos": "Campos",
+    "InformacionCampo": "Información del campo",
+    "NombreEsquema": "Nombre del esquema",
+    "TipoCampo": "Tipo de campo",
+    "Etiquetas": "Etiquetas",
+    "SeleccionarEtiqueta": "Seleccionar etiquetas",
+    "Catalogo": "Catálogo",
+    "TooltipEtiquetasDescripcion": "Selecciona qué etiquetas estarán relacionadas con tu esquema. Las etiquetas mostradas son todas aquellas que están destinadas a ser usadas para identificar y clasificar recursos.",
+    "SeleccionarCatalogo": "Seleccionar catálogo",
+    "ConfiguracionFormulario": "Configuración del Formulario",
+    "CamposRequeridos": "Requeridos",
+    "CantidadCampos": "Cantidad de campos",
+    "OcultarPanel": "Ocultar panel",
+    "MostrarPanel": "Mostrar panel",
+    "NoCampos": "No hay campos configurados",
+    "InstruccionesCampos": "Arrastra campos desde el panel lateral o agrega nuevos campos para comenzar a configurar tu formulario.",
+    "Requerido": "Requerido",
+    "Nuevo": "Nuevo",
+    "SeleccionarSeccion": "Seleccionar o crear sección",
+    "VistaPreviaCampo": "Vista previa del campo",
+    "Expandir": "Expandir",
+    "Colapsar": "Colapsar",
+    "CamposPred": "Campos Predefinidos",
+    "DescripcionAgregarCampo": "Se agregará un nuevo campo que podrás configurar directamente en el área principal",
+    "NuevoCampo": "Nuevo Campo",
+    "VistaPreviaTexto": "Texto aquí...",
+    "SiNo": "Sí/No",
+    "SubirImagen": "Subir imagen",
+    "VistaPreviaNoDisponible": "Vista previa no disponible para {{tipo}}",
+    "Filtros": "Filtros",
+    "general": "General",
+    "FiltrarPorSeccion": "Filtrar por sección",
+    "TodasLasSecciones": "Todas las secciones",
+    "LimpiarTodosFiltros": "Limpiar todos los filtros",
+    "NoHaySecciones": "No hay secciones disponibles",
+    "NoSePuedenCombinarSecciones": "No se pueden combinar secciones",
+    "Arrastrar": "Arrastrar para reordenar",
+    "Soltar": "Soltar para colocar",
+    "Asignaciones": "Asignaciones",
+    "Lanzamiento": "Lanzamiento",
+    "SeccionObligatoria": "Seccion Obligatoria",
+    "VariacionSelect": "Seleccione una Variacion",
+    "Variacion": "Variacion",
+    "CamposPredefinidos": {
+      "Calificacion1a5": "Calificación 1-5",
+      "Calificacion1a10": "Calificación 1-10",
+      "EstaSatisfecho": "¿Está satisfecho?",
+      "Comentarios": "Comentarios"
+    },
+    "Errors": {
+      "CatalogoNoSeleccionado": "Catálogo no seleccionado",
+      "CatalogoRequerido": "Catálogo requerido",
+      "CampoFaltanDatos": "Faltan datos del campo"
+    },
+    "Toaster": {
+      "CampoActualizado": "Field updated successfully",
+      "CatalogVacio": "Debe poner primero valores al catálogo"
+    }
+  },
+  "FormValidateAccessPublic": {
+    "Titles": {
+      "PortalAcceso": "Portal de Acceso",
+      "AlFormulario": "al Formulario",
+      "CargandoFormulario": "Cargando Formulario",
+      "FormularioNoEncontrado": "Formulario No Encontrado",
+      "AccesoSeguro": "Acceso Seguro",
+      "DetallesFormulario": "Detalles del Formulario",
+      "DatosAsignado": "Datos del Asignado",
+      "InformacionSeguridad": "Información de Seguridad",
+      "ErrorAutenticacion": "Error de Autenticación",
+      "CompletedForm": "Este formulario ha sido completado previamente"
+    },
+    "Descriptions": {
+      "ReviseInformacion": "Revise cuidadosamente la información del formulario y proporcione su clave de acceso autorizada para continuar con el proceso",
+      "CompleteFormulario": "Complete este formulario para enviar su información",
+      "PreparandoInformacion": "Preparando información del formulario para su revisión...",
+      "FormularioNoDisponible": "El formulario solicitado no existe o no está disponible en este momento."
+    },
+    "FormTypes": {
+      "FormularioPublico": "Formulario Público",
+      "FormularioAsignado": "Formulario Asignado",
+      "AccesibleClave": "Accesible con clave de acceso",
+      "AccesoPersonalizado": "Acceso personalizado requerido"
+    },
+    "FormInfo": {
+      "FechaCreacion": "Fecha de Creación",
+      "FechaInicio": "Fecha de Lanzamiento",
+      "FechaCierre": "Fecha de Cierre",
+      "TiempoEstimado": "Tiempo Estimado",
+      "MinutosEstimados": "5-10 minutos"
+    },
+    "MetadataLabels": {
+      "NombreCompleto": "Nombre Completo",
+      "AreaDepartamento": "Área/Departamento",
+      "PuestoTrabajo": "Puesto de Trabajo",
+      "CorreoElectronico": "Correo Electrónico",
+      "Telefono": "Teléfono",
+      "InformacionVerificada": "Información del asignado verificada"
+    },
+    "Security": {
+      "InformacionSeguridad": "Una vez que proporcione la clave de acceso correcta, tendrá acceso completo al formulario. Todos sus datos serán procesados de forma segura y confidencial.",
+      "CifradoSSL": "Cifrado SSL",
+      "DatosProtegidos": "Datos Protegidos",
+      "Verificado": "Verificado"
+    },
+    "AccessForm": {
+      "ClaveAcceso": "Clave de Acceso",
+      "IngreseClave": "Ingrese su clave de acceso",
+      "IngresarFormulario": "Ingresar al Formulario",
+      "VerificandoAcceso": "Verificando Acceso...",
+      "ClaveProporcionada": "La clave de acceso es proporcionada por el administrador del sistema",
+      "ValidezTemporal": "Las claves tienen validez temporal por razones de seguridad"
+    },
+    "Navigation": {
+      "RegresarInicio": "Regresar al Inicio",
+      "Entendido": "Entendido"
+    },
+    "Errors": {
+      "IDRequerido": "El identificador del formulario es requerido.",
+      "ErrorCargarFormulario": "Hubo un error al cargar el formulario.",
+      "ClaveRequerida": "Debes ingresar una clave de acceso.",
+      "NoCargoInformacion": "No se pudo cargar la información del formulario.",
+      "ClaveIncorrecta": "La clave de acceso es incorrecta.",
+      "FormularioNoDisponible": "Este formulario no está disponible en este momento.",
+      "Default": "Ha ocurrido un error inesperado. Inténtelo nuevamente.",
+      "FormularioNoActivo": "El formulario asignado no está activo.",
+      "FormularioNoDisponibleAun": "El formulario aún no está disponible.",
+      "FormularioExpirado": "El formulario asignado ha expirado.",
+      "CompletedForm": "Este formulario ha sido completado previamente"
+    }
+  },
+  "FormSuccess": {
+    "Title": "¡Formulario Enviado!",
+    "Subtitle": "Tu respuesta ha sido registrada correctamente",
+    "Confirmation": {
+      "Chip": "PROCESADO EXITOSAMENTE",
+      "Message": "Hemos recibido tu formulario y toda la información ha sido procesada correctamente."
+    },
+    "Footer": {
+      "Help": "Si tienes alguna pregunta, contacta al administrador del sistema"
+    }
+  }
+}

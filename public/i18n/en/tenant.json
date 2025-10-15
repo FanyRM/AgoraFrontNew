@@ -1,0 +1,75 @@
+{
+  "TenantRegister": {
+    "Nombre": "Name",
+    "NombreTenant": "System Name",
+    "Toaster": {
+      "HuboErrorAgregar": "There was an error adding the tenant",
+      "DescAvisoNombreTenant": "A System name has not been entered in the field",
+      "RegistroExitoso": "System registered successfully",
+      "ErrorEliminar": "Names do not match",
+      "ExitoEliminar": "Record deleted successfully",
+      "UsuarioAdminExito": "Admin user created successfully",
+      "TenantCreadoSinAdmin": "Tenant created without an admin user."
+    },
+    "ModalAdmin": {
+      "Titulo": "Create Admin User",
+      "MensajeTitulo": "Tenant \"{{tenantName}}\" created successfully",
+      "MensajeConfirmacion": "Do you want to create an admin user?",
+      "EmailLabel": "Admin Email",
+      "EmailPlaceholder": "admin@company.com",
+      "InfoPreTitulo": "Will be created with:",
+      "InfoPreNombre": "Name",
+      "InfoPreApellido": "Last Name",
+      "InfoPreApellidoValor": "Admin",
+      "InfoPreRol": "Role",
+      "BotonOmitir": "Skip",
+      "BotonCreando": "Register",
+      "BotonCrear": "Register"
+    }
+  },
+  "BaseConfigurationTag": {
+    "NombreTag": "Tag Name",
+    "SeleccionarTag": "Select Color Tag",
+    "SeleccionarCategoria": "Select category",
+    "Toaster": {
+      "DescTagAgregada": "Tag was added successfully",
+      "DescTagEliminada": "Tag was deleted successfully",
+      "DescAvisoFaltanDatos": "Not all data has been specified to create the tag"
+    },
+    "AddNewTag": "Add new tag",
+    "CompleteInfo": "Complete the information",
+    "ClicktoExpand": "Click to expand"
+  },
+  "FormEdit": {
+    "NombreEsquema": "Schema name",
+    "Campos": "Fields",
+    "TipoCampo": "Field type",
+    "Catalogo": "Catalog"
+  },
+  "CatalogsConfiguration": {
+    "NombreCatalogo": "Catalog name",
+    "NombreRegistro": "New data",
+    "EditarValores": "Edit catalog values",
+    "SinDatos": "No data",
+    "Toaster": {
+      "FaltanDatos": "Not all data has been specified to create the catalog",
+      "CatalogoAgregado": "Catalog added successfully",
+      "CatalogoEliminado": "Catalog deleted successfully",
+      "FaltanDatosValor": "Not all data has been specified to create the value",
+      "ValorEliminado": "Value deleted successfully",
+      "ValoresGuardados": "Values saved successfully",
+      "ValoresDuplicados": "Value already exist"
+    },
+    "AddNewCatalog": "Add new catalog",
+    "ModalCatalogos": {
+      "CambiosNoGuardados": "Unsaved changes",
+      "Descripcion": "You have unsaved changes. Are you sure you want to close without saving? Changes will be lost.",
+      "ConfirmarDescartar": "Discard changes",
+      "Cancelar": "Continue editing"
+    },
+    "TooltipTipoEtiquetaDescripcion": "This section is used to classify tags within the same type, allowing their organization and filtering by specific internal groups."
+  },
+  "BaseConfigurationCatalogs": {
+    "TooltipTipoEtiquetaDescripcion": "You can select an existing subcategory or create a new one by typing the name."
+  }
+}

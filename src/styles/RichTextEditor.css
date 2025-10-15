@@ -1,0 +1,326 @@
+/* Variables para el Modo Oscuro */
+.dark {
+  --dark-bg-primary: #1e1f21;
+  --dark-bg-content: #252628;
+  --dark-bg-secondary: #2c2e30;
+  --dark-border: #444;
+  --dark-text-primary: #e0e0e0;
+}
+
+.custom-editor .rsw-editor {
+  /* Contenedor principal del editor */
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  background: #fafafa;
+}
+
+/* --- Barra de Herramientas y Botones (Modo Claro) --- */
+
+.custom-editor .rsw-toolbar {
+  background: linear-gradient(135deg, #f5f5f5, #eeeeee);
+  border-bottom: 1px solid #e0e0e0;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.custom-editor .rsw-btn {
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 4px;
+  color: #616161;
+  margin: 0 2px;
+  padding: 6px 8px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+}
+
+.custom-editor .rsw-btn:hover {
+  background: rgba(0, 0, 0, 0.08);
+  color: #424242;
+}
+
+/* Estado activo para botones */
+.custom-editor .rsw-btn[data-active="true"],
+.custom-editor .rsw-btn.active {
+  background: #2196f3 !important;
+  color: white !important;
+  border-color: #1976d2 !important;
+}
+
+.custom-editor .rsw-separator {
+  background: #e0e0e0;
+  width: 1px;
+  height: 20px;
+  margin: 0 6px;
+}
+
+/* Dropdowns */
+.custom-editor .rsw-dd {
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 4px;
+  color: #616161;
+  padding: 6px 8px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+}
+
+/* Estilos para el select dentro del dropdown */
+.custom-editor .rsw-dd select,
+.custom-editor select.rsw-dd {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Estilos para las opciones del select en modo claro */
+.custom-editor .rsw-dd select option,
+.custom-editor select.rsw-dd option {
+  background: white;
+  color: #333333;
+  padding: 8px;
+}
+
+/* --- Área de Contenido (Modo Claro) --- */
+.custom-editor .rsw-ce {
+  /* Content Editable Area */
+  min-height: 300px;
+  max-height: 500px;
+  padding: 16px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  background: white;
+  color: #333333;
+  resize: vertical;
+  overflow-y: auto;
+}
+
+.custom-editor .rsw-ce:focus {
+  outline: none;
+  background: white;
+}
+
+/* Ocultar barra de herramientas (usada por `containerProps`) */
+.no-toolbar .rsw-toolbar {
+  display: none;
+}
+
+/* --- Estilos para Modo Oscuro (.dark) --- */
+
+.dark .custom-editor .rsw-editor {
+  border: 1px solid var(--dark-border);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  background: var(--dark-bg-primary);
+}
+
+.dark .custom-editor .rsw-toolbar {
+  background: var(--dark-bg-secondary);
+  border-bottom: 1px solid var(--dark-border);
+}
+
+.dark .custom-editor .rsw-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--dark-text-primary);
+}
+
+.dark .custom-editor .rsw-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+/* Estado activo en modo oscuro */
+.dark .custom-editor .rsw-btn[data-active="true"],
+.dark .custom-editor .rsw-btn.active {
+  background: #1976d2 !important;
+  color: white !important;
+  border-color: #1565c0 !important;
+}
+
+.dark .custom-editor .rsw-separator {
+  background: var(--dark-border);
+}
+
+.dark .custom-editor .rsw-dd {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--dark-text-primary);
+}
+
+/* Select en modo oscuro */
+.dark .custom-editor .rsw-dd select,
+.dark .custom-editor select.rsw-dd {
+  background: transparent;
+  color: var(--dark-text-primary);
+}
+
+/* Options del select en modo oscuro */
+.dark .custom-editor .rsw-dd select option,
+.dark .custom-editor select.rsw-dd option,
+.dark .custom-editor .rsw-dd select:focus option,
+.dark .custom-editor select.rsw-dd:focus option {
+  background: var(--dark-bg-secondary);
+  color: var(--dark-text-primary);
+  padding: 8px;
+}
+
+.dark .custom-editor .rsw-ce {
+  background: var(--dark-bg-content);
+  color: var(--dark-text-primary);
+}
+
+.dark .custom-editor .rsw-ce:focus {
+  background: var(--dark-bg-content);
+}
+
+/* --- Estilos para Contenido Interno (Listas, Enlaces, Bloques) --- */
+
+.custom-editor .rsw-ce ul {
+  list-style: disc;
+  padding-left: 2em;
+  margin: 0.5em 0;
+}
+
+.custom-editor .rsw-ce ol {
+  list-style: decimal;
+  padding-left: 2em;
+  margin: 0.5em 0;
+}
+
+.custom-editor .rsw-ce a {
+  color: #2196f3;
+  text-decoration: underline;
+}
+
+.dark .custom-editor .rsw-ce a {
+  color: #64b5f6;
+}
+
+/* Encabezados */
+.custom-editor .rsw-ce h1 {
+  font-size: 2.5em;
+  font-weight: 700;
+  margin: 0.6em 0;
+  line-height: 1.2;
+}
+
+.custom-editor .rsw-ce h2 {
+  font-size: 2em;
+  font-weight: 700;
+  margin: 0.7em 0;
+  line-height: 1.3;
+}
+
+.custom-editor .rsw-ce h3 {
+  font-size: 1.75em;
+  font-weight: 600;
+  margin: 0.8em 0;
+  line-height: 1.3;
+}
+
+.custom-editor .rsw-ce h4 {
+  font-size: 1.5em;
+  font-weight: 600;
+  margin: 0.9em 0;
+  line-height: 1.4;
+}
+
+.custom-editor .rsw-ce h5 {
+  font-size: 1.25em;
+  font-weight: 600;
+  margin: 1em 0;
+  line-height: 1.4;
+}
+
+.custom-editor .rsw-ce h6 {
+  font-size: 1.1em;
+  font-weight: 600;
+  margin: 1em 0;
+  line-height: 1.4;
+}
+
+/* Párrafos */
+.custom-editor .rsw-ce p {
+  margin: 0.5em 0;
+}
+
+/* Citas (Blockquote) */
+.custom-editor .rsw-ce blockquote {
+  border-left: 4px solid #e0e0e0;
+  padding-left: 1em;
+  margin: 1em 0;
+  color: #666;
+  font-style: italic;
+}
+
+.dark .custom-editor .rsw-ce blockquote {
+  border-left-color: var(--dark-border);
+  color: #aaa;
+}
+
+.custom-editor .rsw-ce code {
+  background: rgba(0, 0, 0, 0.05);
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: "Courier New", monospace;
+  font-size: 0.9em;
+}
+
+.dark .custom-editor .rsw-ce code {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Bloques de código (Pre) */
+.custom-editor .rsw-ce pre {
+  background: rgba(0, 0, 0, 0.05);
+  padding: 12px;
+  border-radius: 4px;
+  overflow-x: auto;
+  margin: 1em 0;
+}
+
+.dark .custom-editor .rsw-ce pre {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.custom-editor .rsw-ce pre code {
+  background: transparent;
+  padding: 0;
+}
+
+.dark .custom-editor .rsw-ce,
+.dark .custom-editor .rsw-ce * {
+  color: var(--dark-text-primary) !important;
+  background-color: transparent !important;
+}
+
+.dark .custom-editor .rsw-ce::selection,
+.dark .custom-editor .rsw-ce *::selection {
+  background: rgba(100, 181, 246, 0.35);
+  color: #fff;
+}
+
+.dark .custom-editor .rsw-ce [style*="background-color: rgb(255"],
+.dark .custom-editor .rsw-ce [style*="background-color: #fff"],
+.dark .custom-editor .rsw-ce [style*="background:white"] {
+  background-color: transparent !important;
+}
+
+.dark .custom-editor .rsw-ce [style*="color: rgb(0, 0, 0)"],
+.dark .custom-editor .rsw-ce [style*="color:#000"],
+.dark .custom-editor .rsw-ce [style*="color:black"] {
+  color: var(--dark-text-primary) !important;
+}

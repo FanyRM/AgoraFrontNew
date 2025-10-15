@@ -1,0 +1,12 @@
+{
+  "BaseConfiguration": {
+    "BaseTags": "Tag Configuration",
+    "BasesCatalog": "Catalog Configuration"
+  },
+  "BaseFormConfiguration": {
+    "EditForm": "Edit",
+    "FormLaunch": "Launch",
+    "Metrics": "Metrics",
+    "Responses":"Responses"
+  }
+}

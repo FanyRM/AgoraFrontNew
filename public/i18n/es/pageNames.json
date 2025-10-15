@@ -1,0 +1,38 @@
+{
+  "Page": {
+    "AdministrarTenants": "Sistemas",
+    "TagConfiguration": "Configuración",
+    "FormList": "Formularios",
+    "FormConfiguration": "Configuración",
+    "Personal": "Participantes",
+    "Forms": "Respuestas",
+    "CreateForms": "Crear formulario",
+    "EditForm": "Editar formulario",
+    "ViewForm": "Visualizar formulario",
+    "Reports": "Reportes",
+    "Users": "Usuarios"
+  },
+  "Navbar": {
+    "Clientes": "Sistemas",
+    "General": "General",
+    "Administrator": "Administrador",
+    "Manager": "Gerente",
+    "Operator": "Operador"
+  },
+  "Index": {
+    "GeneralIndex": "General",
+    "AssimmentGeneral": "Asignaciones"
+  },
+  "Descriptions": {
+    "Customer": {
+      "Customer": "Administración de inquilinos",
+      "Tag": "Configurar las etiqueta del inquilino",
+      "Users": "Configurar usuarios"
+    },
+    "General": {
+      "Schemas": "Configuración de  esquemas generales",
+      "Forms": "Administración de recursos generales",
+      "Personal": "Administración de personal general"
+    }
+  }
+}

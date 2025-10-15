@@ -1,0 +1,20 @@
+{
+  "ParticipantsRegister": {
+    "Nombre": "Nombre",
+    "Email": "Correo electrónico",
+    "Apellido": "Apellido",
+    "Telefono": "Número teléfonico",
+    "Etiquetas": "Etiquetas",
+    "Toaster": {
+      "ParticipanteEliminado": "Participante eliminado existosamente"
+    },
+    "NombreRequerido": "El nombre es requerido",
+    "ApellidoRequerido": "El apellido es requerido",
+    "EmailRequerido": "El correo electrónico es requerido",
+    "NumeroRequerido": "El número de teléfono es requerido",
+    "EmailValido": "Por favor ingrese un correo electrónico válido",
+    "NumeroValido": "Por favor ingrese un número de teléfono válido",
+    "PersonalRegistrado": "El Participante registrado con éxito"
+  },
+  "RegistrarParticipantes": "Agregar nuevo participante"
+}

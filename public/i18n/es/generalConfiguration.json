@@ -1,0 +1,12 @@
+{
+  "BaseConfiguration": {
+    "BaseTags": "Configuración de Etiquetas",
+    "BasesCatalog": "Configuración de Catalogos"
+  },
+  "BaseFormConfiguration": {
+    "EditForm": "Editar",
+    "FormLaunch": "Lanzamiento",
+    "Metrics": "Métricas",
+    "Responses":"Respuestas"
+  }
+}

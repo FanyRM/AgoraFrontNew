@@ -1,0 +1,75 @@
+{
+  "TenantRegister": {
+    "Nombre": "Nombre",
+    "NombreTenant": "Nombre del sistema",
+    "Toaster": {
+      "HuboErrorAgregar": "Hubo un error al agregar el tenant",
+      "DescAvisoNombreTenant": "No se ha ingresado un nombre de sistema en el campo",
+      "RegistroExitoso": "sistema registrado con éxito",
+      "ErrorEliminar": "Los nombres no coinciden",
+      "ExitoEliminar": "Registro eliminado satisfactoriamente",
+      "UsuarioAdminExito": "Usuario administrador creado exitosamente",
+      "TenantCreadoSinAdmin": "Tenant creado sin usuario administrador."
+    },
+    "ModalAdmin": {
+      "Titulo": "Crear Usuario Administrador",
+      "MensajeTitulo": "Tenant \"{{tenantName}}\" creado exitosamente",
+      "MensajeConfirmacion": "¿Deseas crear un usuario administrador?",
+      "EmailLabel": "Email del Administrador",
+      "EmailPlaceholder": "admin@empresa.com",
+      "InfoPreTitulo": "Se creará con:",
+      "InfoPreNombre": "Nombre",
+      "InfoPreApellido": "Apellido",
+      "InfoPreApellidoValor": "Admin",
+      "InfoPreRol": "Rol",
+      "BotonOmitir": "Omitir",
+      "BotonCreando": "Registrar",
+      "BotonCrear": "Registrar"
+    }
+  },
+  "BaseConfigurationTag": {
+    "NombreTag": "Nombre de la etiqueta",
+    "SeleccionarTag": "Seleccionar color de etiqueta",
+    "SeleccionarCategoria": "Seleccionar categoría",
+    "Toaster": {
+      "DescTagAgregada": "Se agregó la etiqueta exitosamente",
+      "DescTagEliminada": "La etiqueta fue eliminada exitosamente",
+      "DescAvisoFaltanDatos": "No se han especificado todos los datos para crear la etiqueta"
+    },
+    "AddNewTag": "Agregar nueva etiqueta",
+    "CompleteInfo": "Completa la Información",
+    "ClicktoExpand": "Click para expandir"
+  },
+  "FormEdit": {
+    "NombreEsquema": "Nombre del esquema",
+    "Campos": "Campos",
+    "TipoCampo": "Tipo del campo",
+    "Catalogo": "Catalogo"
+  },
+  "CatalogsConfiguration": {
+    "NombreCatalogo": "Nombre del catálogo",
+    "NombreRegistro": "Nuevo registro",
+    "EditarValores": "Editar valores de catalogo",
+    "SinDatos": "Sin datos",
+    "Toaster": {
+      "FaltanDatos": "No se han especificado todos los datos para crear el catálogo",
+      "CatalogoAgregado": "Catálogo agregado satisfactoriamente",
+      "CatalogoEliminado": "Catálogo eliminado satisfactoriamente",
+      "FaltanDatosValor": "No se han especificado todos los datos para crear el valor",
+      "ValorEliminado": "Valor eliminado satisfactoriamente",
+      "ValoresGuardados": "Valores guardados satisfactoriamente",
+      "ValoresDuplicados": "El valor ya está registrado"
+    },
+    "AddNewCatalog": "Agregar un nuevo catalogo",
+    "ModalCatalogos": {
+      "CambiosNoGuardados": "Cambios no guardados",
+      "Descripcion": "Tiene cambios no guardados. ¿Está seguro de cerrar sin guardar? Los cambios se perderán.",
+      "ConfirmarDescartar": "Descartar cambios",
+      "Cancelar": "Continuar editando"
+    },
+    "TooltipTipoEtiquetaDescripcion": "Esta sección es utilizada para clasificar etiquetas dentro de un mismo tipo, permitiendo su organización y filtrado por grupos internos específicos."
+  },
+  "BaseConfigurationCatalogs": {
+    "TooltipTipoEtiquetaDescripcion": "Puedes seleccionar una subcategoria existente o crear una nueva escribiendo el nombre."
+  }
+}

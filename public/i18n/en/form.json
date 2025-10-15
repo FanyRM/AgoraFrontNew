@@ -1,0 +1,232 @@
+{
+  "FormList": {
+    "FormName": "Form name",
+    "SelectTags": "Select tags",
+    "NuevoFormulario": "Add new form",
+    "LaunchFolio": "Launch folio",
+    "SelectFolio": "Select assignment",
+    "Retro": "Comments from Feedback",
+    "Retroalimentacion": "Feedback",
+    "Toaster": {
+      "FormAgregado": "Form added successfully",
+      "ErrorFormulario": "Form data is missing",
+      "CampoAgregado": "Field added successfully",
+      "ExitoEliminar": "Record deleted successfully"
+    }
+  },
+  "FormLaunch": {
+    "launchDate": "Start Date",
+    "CloseDate": "End Date",
+    "TypeForm": "Form Type",
+    "CreateFormLaunch": "Schedule launch",
+    "folio": "Folio",
+    "Status": "Status",
+    "Toaster": {
+      "CampoAgregado": "Launch added successfully",
+      "ExitoEliminar": "Record deleted successfully"
+    },
+    "LaunchStatus": {
+      "Closed": "Closed",
+      "InProgress": "In Progress",
+      "NotStarted": "Not Started"
+    }
+  },
+  "TypeForm": {
+    "WithAssignments": "With assignments",
+    "Anonymous": "Anonymous",
+    "Open": "Open",
+    "AssignedWithFeedback": "Assigned with feedback"
+  },
+  "FieldVariations": {
+    "NormalText": "Normal Text",
+    "RichText": "Rich Text",
+    "RichTextStatic": "Rich Text Estatic",
+    "UniqueSelection": "Unique Selection",
+    "UniqueSelectionList": "Dropdown list (single choice)",
+    "MultipleSelectionList": "Option list (survey style)",
+    "MultipleSelection": "Multiple Selection",
+    "FeedbackString": "Feedback Text"
+  },
+  "FormStatus": {
+    "Assigned": "Assigned",
+    "InProgress": "In progress",
+    "Open": "Open",
+    "Completed": "Completed",
+    "CompletedOutOfTime": "Completed out of time",
+    "Feedback": "Feedback"
+  },
+  "FormAssignment": {
+    "NombreEncuesta": "Survey name",
+    "surveyNamePlaceholder": "Enter the survey name",
+    "periodoDisponibilidad": "Availability period",
+    "launchDate": "Start date",
+    "closeDate": "End date",
+    "EditDates": "Edit dates",
+    "AddNewParticipant": "Assign Participant",
+    "SelectAssiment": "Select participant",
+    "NoDate": "No date assigned",
+    "FormularioNoAbierto": "Form not open",
+    "FormExpired": "The form has expired",
+    "Table": {
+      "Participante": "Participant",
+      "Estado": "Status",
+      "Inicio": "Start",
+      "UltimaModificacion": "Last modification date",
+      "Acciones": "Actions"
+    },
+    "EditDateModal": {
+      "Title": "Edit end date"
+    },
+    "Errors": {
+      "FormularioFechaFaltante": "The selected form or the date to update is missing"
+    },
+    "Toaster": {
+      "NoParticipantes": "You must select at least one participant",
+      "ParticipanteAsignado": "Participant assigned succesfully",
+      "ParticipanteDesasignado": "Participant was unassigned succesfully",
+      "CampoEditado": "Field edited successfully"
+    }
+  },
+  "FormEdit": {
+    "Campos": "Fields",
+    "InformacionCampo": "Field information",
+    "NombreEsquema": "Form name",
+    "TipoCampo": "Field type",
+    "Etiquetas": "Tags",
+    "SeleccionarEtiqueta": "Select tags",
+    "Catalogo": "Catalog",
+    "TooltipEtiquetasDescripcion": "Select which tags will be related to your Form. The tags shown are all those intended to be used to identify and classify resources.",
+    "SeleccionarCatalogo": "Select catalog",
+    "ConfiguracionFormulario": "Form Configuration",
+    "CamposRequeridos": "required",
+    "CantidadCampos": "Number of fields",
+    "OcultarPanel": "Hide panel",
+    "MostrarPanel": "Show panel",
+    "NoCampos": "No fields configured",
+    "InstruccionesCampos": "Drag fields from the side panel or add new fields to start configuring your form.",
+    "Requerido": "Required",
+    "Nuevo": "New",
+    "SeleccionarSeccion": "Select or create section",
+    "VistaPreviaCampo": "Field preview",
+    "Expandir": "Expand",
+    "Colapsar": "Collapse",
+    "CamposPred": "Predefined Fields",
+    "DescripcionAgregarCampo": "A new field will be added that you can configure directly in the main area",
+    "NuevoCampo": "New Field",
+    "VistaPreviaTexto": "Text here...",
+    "SiNo": "Yes/No",
+    "SubirImagen": "Upload image",
+    "VistaPreviaNoDisponible": "Preview not available for {{tipo}}",
+    "Filtros": "Filters",
+    "general": "General",
+    "FiltrarPorSeccion": "Filter by section",
+    "TodasLasSecciones": "All sections",
+    "LimpiarTodosFiltros": "Clear all filters",
+    "NoHaySecciones": "No sections available",
+    "NoSePuedenCombinarSecciones": "Sections cannot be combined",
+    "Arrastrar": "Drag to reorder",
+    "Soltar": "Drop to place",
+    "Asignaciones": "Assignments",
+    "Lanzamiento": "Launch",
+    "SeccionObligatoria": "Required Section",
+    "VariacionSelect": "Select a Variation",
+    "Variacion": "Variation",
+    "CamposPredefinidos": {
+      "Calificacion1a5": "Rating 1-5",
+      "Calificacion1a10": "Rating 1-10",
+      "EstaSatisfecho": "Are you satisfied?",
+      "Comentarios": "Comments"
+    },
+    "Errors": {
+      "CatalogoNoSeleccionado": "Catalog not selected",
+      "CatalogoRequerido": "Catalog required",
+      "CampoFaltanDatos": "Field data is missing"
+    },
+    "Toaster": {
+      "CampoActualizado": "Field updated successfully",
+      "CatalogVacio": "You must put the first values ​​in the catalog."
+    }
+  },
+  "FormValidateAccessPublic": {
+    "Titles": {
+      "PortalAcceso": "Access Portal",
+      "AlFormulario": "to Form",
+      "CargandoFormulario": "Loading Form",
+      "FormularioNoEncontrado": "Form Not Found",
+      "AccesoSeguro": "Secure Access",
+      "DetallesFormulario": "Form Details",
+      "DatosAsignado": "Assignee Data",
+      "InformacionSeguridad": "Security Information",
+      "ErrorAutenticacion": "Authentication Error",
+      "CompletedForm": "This form has been completed previously"
+    },
+    "Descriptions": {
+      "ReviseInformacion": "Carefully review the form information and provide your authorized access key to continue with the process",
+      "CompleteFormulario": "Complete this form to submit your information",
+      "PreparandoInformacion": "Preparing form information for your review...",
+      "FormularioNoDisponible": "The requested form does not exist or is not available at this time."
+    },
+    "FormTypes": {
+      "FormularioPublico": "Public Form",
+      "FormularioAsignado": "Assigned Form",
+      "AccesibleClave": "Accessible with access key",
+      "AccesoPersonalizado": "Personalized access required"
+    },
+    "FormInfo": {
+      "FechaCreacion": "Creation Date",
+      "FechaInicio": "Launch Date",
+      "FechaCierre": "Close Date",
+      "TiempoEstimado": "Estimated Time",
+      "MinutosEstimados": "5-10 minutes"
+    },
+    "MetadataLabels": {
+      "NombreCompleto": "Full Name",
+      "AreaDepartamento": "Area/Department",
+      "PuestoTrabajo": "Job Position",
+      "CorreoElectronico": "Email",
+      "Telefono": "Phone",
+      "InformacionVerificada": "Verified assignee information"
+    },
+    "Security": {
+      "InformacionSeguridad": "Once you provide the correct access key, you will have full access to the form. All your data will be processed securely and confidentially.",
+      "CifradoSSL": "SSL Encryption",
+      "DatosProtegidos": "Protected Data",
+      "Verificado": "Verified"
+    },
+    "AccessForm": {
+      "ClaveAcceso": "Access Key",
+      "IngreseClave": "Enter your access key",
+      "IngresarFormulario": "Enter Form",
+      "VerificandoAcceso": "Verifying Access...",
+      "ClaveProporcionada": "The access key is provided by the system administrator",
+      "ValidezTemporal": "Keys have temporary validity for security reasons"
+    },
+    "Navigation": {
+      "RegresarInicio": "Return to Home",
+      "Entendido": "Understood"
+    },
+    "Errors": {
+      "IDRequerido": "The form identifier is required.",
+      "ErrorCargarFormulario": "There was an error loading the form.",
+      "ClaveRequerida": "You must enter an access key.",
+      "NoCargoInformacion": "Form information could not be loaded.",
+      "ClaveIncorrecta": "The access key is incorrect.",
+      "FormularioNoDisponible": "This form is not available at this time.",
+      "Default": "An unexpected error occurred. Please try again.",
+      "FormularioNoActivo": "The assigned form is not active.",
+      "FormularioNoDisponibleAun": "The form is not yet available.",
+      "FormularioExpirado": "The assigned form has expired."
+    }
+  },
+  "FormSuccess": {
+    "Title": "Form Submitted!",
+    "Subtitle": "Your response has been successfully recorded",
+    "Confirmation": {
+      "Chip": "SUCCESSFULLY PROCESSED",
+      "Message": "We have received your form and all the information has been processed correctly."
+    },
+    "Footer": {
+      "Help": "If you have any questions, please contact the system administrator"
+    }
+  }
+}
